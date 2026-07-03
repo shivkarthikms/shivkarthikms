@@ -27,6 +27,8 @@
 ### 📬 Let's Connect
 * **Email:** msshivkarthik2004@gmail.com
 * **Location:** Bengaluru, Karnataka
-* **LinkedIn:** [Insert your LinkedIn Link Here]
+* **LinkedIn:** www.linkedin.com/in/msshivkarthik
+
+
 
 *Currently seeking new opportunities as a QA Engineer.*
