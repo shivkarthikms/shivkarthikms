@@ -19,7 +19,7 @@
 
 ### 💼 Recent Professional Impact
 * **ShoppersStack Project:** Conducted requirement analysis, designed 30+ test scenarios, and executed comprehensive testing across multiple modules.
-* **Internship (Jan 2026 – Jun 2026):** Managed the end-to-end defect lifecycle—from identification and logging to retesting and closure.
+* **Internship:** Managed the end-to-end defect lifecycle—from identification and logging to retesting and closure.
 * **Automation:** Developed reusable automation frameworks using Java, POM, and FireFlink to improve testing efficiency.
 
 ---
